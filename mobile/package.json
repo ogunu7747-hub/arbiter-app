@@ -5,7 +5,7 @@
   "license": "Apache-2.0",
   "description": "Capacitor shell wrapping the worker console's Vite build (issue #56).",
   "scripts": {
-    "build:web": "npm --prefix ../app run build",
+    "build:web": "node init && npm --prefix ../app run build",
     "add:android": "cap add android",
     "add:ios": "cap add ios",
     "sync": "npm run build:web && cap sync",

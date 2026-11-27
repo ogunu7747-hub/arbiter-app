@@ -6,8 +6,8 @@
   "type": "module",
   "compatibleBackendVersion": "1.0.0",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "preview": "vite preview",
     "check": "node --check src/main.js",
     "test": "vitest run",
