@@ -1,6 +1,4 @@
 node_modules/
-.env
-.env.local
 *.env
 !.env.example
 *.log
@@ -16,3 +14,4 @@ e2e/**/node_modules/
 
 # landing/ local backend override (#44); see landing/config.example.js
 landing/config.js
+config.bat
